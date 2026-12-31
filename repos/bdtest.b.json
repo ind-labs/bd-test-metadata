@@ -1,12 +1,12 @@
 {
   "name": "bdtest.b",
   "url": "https://github.com/ind-labs/bd-test-b",
-  "version": "0.1.4",
+  "version": "1.0.0",
   "deps": [
     {
       "name": "bdtest.a",
       "url": "https://github.com/ind-labs/bd-test-a.git",
-      "version": "0.2.2"
+      "version": "1.0.0"
     }
   ]
 }
